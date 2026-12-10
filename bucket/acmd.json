@@ -1,5 +1,5 @@
 {
-    "version": "0.124.0",
+    "version": "0.125.0",
     "description": "Agent Command: use your hosts' agent sessions from any terminal. On Windows acmd connects to hosts, and runs no sessions of its own.",
     "homepage": "https://github.com/brettmostert/agent-command",
     "license": "MIT",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/brettmostert/homebrew-tap/releases/download/agent-command-v0.124.0/acmd-0.124.0-windows-amd64.zip",
-            "hash": "e34d865131781d7ee16a7d9c85b54081da335e20e2b229c2a055674c317d9b53"
+            "url": "https://github.com/brettmostert/homebrew-tap/releases/download/agent-command-v0.125.0/acmd-0.125.0-windows-amd64.zip",
+            "hash": "42f83318735e3cf89506a967702d0908a52b0e74c1063050dc7f21dd84ecbbb8"
         },
         "arm64": {
-            "url": "https://github.com/brettmostert/homebrew-tap/releases/download/agent-command-v0.124.0/acmd-0.124.0-windows-arm64.zip",
-            "hash": "75784a15d1b60db718ea4492c6c874548ab316ae3ebe4228b1317ea625521df4"
+            "url": "https://github.com/brettmostert/homebrew-tap/releases/download/agent-command-v0.125.0/acmd-0.125.0-windows-arm64.zip",
+            "hash": "45d3bade81b11c077ba33f64b56c4a7a65b377a48da576345e43d48a80e6f1cc"
         }
     },
     "bin": "acmd.exe",
