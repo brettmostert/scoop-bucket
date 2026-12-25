@@ -1,5 +1,5 @@
 {
-    "version": "0.136.0",
+    "version": "0.137.0",
     "description": "Agent Command: run AI coding agents and terminals as local or remote sessions from any machine.",
     "homepage": "https://github.com/brettmostert/agent-command",
     "license": "MIT",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/brettmostert/homebrew-tap/releases/download/agent-command-v0.136.0/acmd-0.136.0-windows-amd64.zip",
-            "hash": "dd4f56248a23cf07f90840f4d087adb74a5d026d0570b32a9c3a4b4b8fda8eb5"
+            "url": "https://github.com/brettmostert/homebrew-tap/releases/download/agent-command-v0.137.0/acmd-0.137.0-windows-amd64.zip",
+            "hash": "7d4434b2807b5dfc2c032ab4f949bd6dd9fa5ad63a6274c65fa1562367b6723c"
         },
         "arm64": {
-            "url": "https://github.com/brettmostert/homebrew-tap/releases/download/agent-command-v0.136.0/acmd-0.136.0-windows-arm64.zip",
-            "hash": "8ab585655a5e874695993fea5d34a9cd4a639fa52b283935af5d0cac3e8cfa59"
+            "url": "https://github.com/brettmostert/homebrew-tap/releases/download/agent-command-v0.137.0/acmd-0.137.0-windows-arm64.zip",
+            "hash": "8b1e274cd028c63209834691f362d8aca7103552d68c495a9bbfe32d74dbc610"
         }
     },
     "bin": "acmd.exe",
